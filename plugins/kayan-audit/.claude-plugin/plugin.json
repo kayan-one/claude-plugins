@@ -1,0 +1,8 @@
+{
+  "name": "kayan-audit",
+  "version": "1.0.0",
+  "description": "مكتب المراجعة: مراجعة ملفات المراجعة قبل التوقيع، والإجراءات التحليلية على الميزان، وفحص القيود، ومراجعة أوراق العمل، والزكاة وضريبة الدخل والاستقطاع، وقائمة فحص القوائم والإيضاحات، وخطاب الإدارة، على ملفات عملاء مكتبك في منصة كيان (Kayan One) وبصلاحياتك فيها.",
+  "author": { "name": "Kayan One", "url": "https://kayan-one.com" },
+  "homepage": "https://kayan-one.com",
+  "keywords": ["audit", "isa", "zakat", "socpa", "arabic", "kayan"]
+}
